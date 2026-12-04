@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="docs/images/wonderkids-banner.png" alt="WonderKids English - Child-Safe AI Learning Chatbot" width="100%" />
+  <img src="docs/images/ai1.png" alt="WonderKids English - Child-Safe AI Learning Chatbot" width="100%" />
 </p>
 
 <h1 align="center">🌟 WonderKids English</h1>
